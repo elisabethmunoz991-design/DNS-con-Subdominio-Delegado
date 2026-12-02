@@ -75,8 +75,7 @@
         comment: "Regla NAT para salida a Internet de la LAN"
 
     - name: Guardar reglas de iptables para persistencia tras reinicios
-      ansible.builtin.shell: |
-        netfilter-persistent save
+      ansible.builtin.shell: netfilter-persistent save
       args:
         creates: /etc/iptables/rules.v4
 # -------------------------------------------------------------
